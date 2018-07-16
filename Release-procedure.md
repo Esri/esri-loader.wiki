@@ -1,9 +1,9 @@
+> NOTE: do **not** manually update the version number in package.json or the CHANGELOG.md - these will be updated by the release script below.
+
 After all commits to be released have been merged into master, on master, run:
 
 ```
-npm version minor
-git push origin --tags
-npm publish
+./scripts/release.sh < major | minor | patch >
 ```
 
 Then go to [Releases](https://github.com/Esri/esri-loader/releases/), click the link for the tag you just pushed, then click on the "Edit Tag" button to add a title and description of what was included in the release.
