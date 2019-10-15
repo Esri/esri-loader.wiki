@@ -1,6 +1,8 @@
+After all commits to be released have been merged into master, make sure the **UNRELEASED** section of the CHANGELOG has entries for everything that will be released.
+
 > NOTE: do **not** manually update the version number in package.json or the CHANGELOG.md - these will be updated by the release script below.
 
-After all commits to be released have been merged into master, on master, run:
+Then run:
 
 ```bash
 ./scripts/release.sh < major | minor | patch >
