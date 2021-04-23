@@ -1,3 +1,5 @@
+Before releasing you must have the [carriage-return CLI](https://github.com/dmfenton/carriage-return#cli) installed.
+
 After all commits to be released have been merged into master, make sure the **UNRELEASED** section of the CHANGELOG has entries for everything that will be released.
 
 > NOTE: do **not** manually update the version number in package.json or the CHANGELOG.md - these will be updated by the release script below.
